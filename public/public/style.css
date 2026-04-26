@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(226, 211, 226);
+    color: black;
+    text-align: center;
+    font-family: Arial;
+    margin: 0;
+}
+
+.faixa {
+    top: 0;
+    width: 100%;
+    background-color: rgb(160, 218, 184);
+    color: black;
+    text-align: left;
+    font-family: Arial;
+    font-size: 25px;
+    font-family: 'Dancing Script', cursive;
+    
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+#produtos img {
+    background-color: white;
+    width: 300px;
+    height: 300px;
+    object-fit: cover; /* evita deformar */
+    border-radius: 40%; /* deixa redondo */
+    border: 3px solid #f8c8dc; /* opcional (rosa floral 🌸) */
+}
+
+#produtos {
+    background: none;
+    background-color: transparent;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
